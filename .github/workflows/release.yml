@@ -41,7 +41,7 @@ jobs:
 
       - uses: actions/setup-node@v7.2.0
         with:
-          node-version: 24
+          node-version: lts/*
           cache: pnpm
 
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
